@@ -52,7 +52,6 @@ dev = [
     "pre-commit",
     "mypy>=2.4",
     "pytest-benchmark",
-    "pytest-codspeed",
     "scipy-stubs",
 ]
 
