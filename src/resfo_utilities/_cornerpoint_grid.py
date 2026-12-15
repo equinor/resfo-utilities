@@ -342,7 +342,7 @@ class CornerpointGrid:
         points: npt.ArrayLike,
         map_coordinates: bool = True,
         tolerance: float = 1.0e-6,
-        cell_mask: npt.ArrayLike | None | MISSING = MISSING,
+        cell_mask: npt.ArrayLike | MISSING | None = MISSING,
     ) -> list[tuple[int, int, int] | None]:
         """Find a cell in the grid which contains the given point.
 
