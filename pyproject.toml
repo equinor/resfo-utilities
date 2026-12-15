@@ -128,3 +128,7 @@ addopts = "-ra --strict-markers"
 
 [tool.uv]
 fork-strategy = "requires-python"
+exclude-newer = "7 days"
+
+[tool.uv.exclude-newer-package]
+resfo = false # Developed by Equinor
