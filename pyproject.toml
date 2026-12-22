@@ -131,3 +131,5 @@ exclude-newer = "7 days"
 
 [tool.uv.exclude-newer-package]
 resfo = false # Developed by Equinor
+# Needed for docutils 0.23 (CVE-2026-144963). Remove from 2026-12-24.
+sphinx-rtd-theme = false
